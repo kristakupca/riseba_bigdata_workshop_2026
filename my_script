@@ -1,0 +1,9 @@
+create database my_db;
+create schema my_first_schema;
+
+CREATE TABLE employees (
+    id INT,
+    name STRING,
+    salary NUMBER(10,2),
+    hire_date DATE
+);
